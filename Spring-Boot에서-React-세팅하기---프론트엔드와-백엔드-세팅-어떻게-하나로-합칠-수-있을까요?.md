@@ -11,5 +11,6 @@ TypeScript CRA를 이용한 프로젝트에서 http-proxy-middleware를 사용�
 참고자료
 
 [create-react-app.dev](https://create-react-app.dev/docs/proxying-api-requests-in-development/)
-[[https://velog.io/@u-nij/Spring-Boot-React.js-개발환경-세팅](https://velog.io/@u-nij/Spring-Boot-React.js-%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD-%EC%84%B8%ED%8C%85)](https://velog.io/@u-nij/Spring-Boot-React.js-%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD-%EC%84%B8%ED%8C%85)
+
+[https://velog.io/@u-nij/Spring-Boot-React.js-개발환경-세팅](https://velog.io/@u-nij/Spring-Boot-React.js-%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD-%EC%84%B8%ED%8C%85)
 [https://freestrokes.tistory.com/164](https://freestrokes.tistory.com/164)
